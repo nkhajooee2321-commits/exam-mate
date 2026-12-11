@@ -104,6 +104,7 @@
 
 ## ۷. نمودار Use Case با Mermaid
 
+```mermaid
 flowchart TB
 
     Student["دانشجو"]
@@ -149,6 +150,7 @@ flowchart TB
 
     UC08 -.->|extend| UC07
     UC12 -.->|extend| UC06
+```
 
 ## ۸. فرضیات و محدودیت‌های مدل
 
